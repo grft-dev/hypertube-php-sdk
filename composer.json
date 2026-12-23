@@ -10,6 +10,7 @@
         "ext-ffi": "*",
         "ext-zip": "*",
         "symfony/http-client": "^5.4",
+        "symfony/polyfill-php80": "^1.16",
         "guzzlehttp/promises": "^2.0"
     },
     "autoload": {
